@@ -1,0 +1,64 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-image",
+      "description": "Children sitting in a circle listening to a story",
+      "imageUrl": "https://images.unsplash.com/photo-1758598737999-e5b659b3d65c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjaGlsZHJlbiUyMHN0b3J5dGVsbGluZ3xlbnwwfHx8fDE3NzA0OTI4MzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "children storytelling"
+    },
+    {
+      "id": "story-1",
+      "description": "A magical forest illustration",
+      "imageUrl": "https://images.unsplash.com/photo-1432958576632-8a39f6b97dc7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtYWdpY2FsJTIwZm9yZXN0fGVufDB8fHx8MTc3MDQ4NTYzOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "magical forest"
+    },
+    {
+      "id": "story-2",
+      "description": "An African savanna sunset",
+      "imageUrl": "https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhZnJpY2FuJTIwc2F2YW5uYXxlbnwwfHx8fDE3NzA0OTI4MzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "african savanna"
+    },
+    {
+      "id": "story-3",
+      "description": "A group of colorful birds",
+      "imageUrl": "https://images.unsplash.com/photo-1695736338019-d9258f713e68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb2xvcmZ1bCUyMGJpcmRzfGVufDB8fHx8MTc3MDQ5MjgzNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "colorful birds"
+    },
+    {
+      "id": "book-1",
+      "description": "Arabic children book cover",
+      "imageUrl": "https://images.unsplash.com/photo-1528459105426-b9548367069b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxib29rJTIwY292ZXJ8ZW58MHx8fHwxNzcwNDQ3ODkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "book cover"
+    },
+    {
+      "id": "book-2",
+      "description": "English children book cover",
+      "imageUrl": "https://images.unsplash.com/photo-1764509195129-1ea255a907b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxpbGx1c3RyYXRlZCUyMGJvb2t8ZW58MHx8fHwxNzcwNDkyODM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "illustrated book"
+    },
+    {
+      "id": "book-3",
+      "description": "French children book cover",
+      "imageUrl": "https://images.unsplash.com/photo-1758598738003-3c2ea5c8b166?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjaGlsZHJlbiUyMGxpdGVyYXR1cmV8ZW58MHx8fHwxNzcwNDkyODM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "children literature"
+    },
+    {
+      "id": "gallery-1",
+      "description": "Children drawing in a workshop",
+      "imageUrl": "https://images.unsplash.com/photo-1723074832961-397744da2380?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhcnQlMjB3b3Jrc2hvcHxlbnwwfHx8fDE3NzA0OTI4MzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "art workshop"
+    },
+    {
+      "id": "gallery-2",
+      "description": "Traditional dance performance",
+      "imageUrl": "https://images.unsplash.com/photo-1768390024933-7293bd089f9b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjdWx0dXJhbCUyMGRhbmNlfGVufDB8fHx8MTc3MDQ5MjgzNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cultural dance"
+    },
+    {
+      "id": "gallery-3",
+      "description": "A librarian reading to kids",
+      "imageUrl": "https://images.unsplash.com/photo-1516042438821-0abd7a73c4b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyZWFkaW5nJTIwa2lkc3xlbnwwfHx8fDE3NzA0OTI4MzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "reading kids"
+    }
+  ]
+}
